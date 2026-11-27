@@ -1,0 +1,34 @@
+{
+  "appId": "com.appify.oselfit",
+  "appName": "OselFit",
+  "webDir": "www",
+  "server": {
+    "url": "https://oselfit.com",
+    "cleartext": false,
+    "allowNavigation": [
+      "oselfit.com",
+      "*.oselfit.com"
+    ],
+    "errorPath": "offline.html"
+  },
+  "backgroundColor": "#0b1416",
+  "appendUserAgent": "AppifyApp",
+  "zoomEnabled": false,
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "backgroundColor": "#0b1416",
+      "style": "DARK"
+    },
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    }
+  },
+  "android": {
+    "webContentsDebuggingEnabled": false
+  }
+}
